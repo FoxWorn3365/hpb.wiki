@@ -14,7 +14,7 @@ $se = function se("banana", "==", "banana");
 ?>
 ```
 Ora abbiamo nella variabile `$se` l'esito della funzione `se`. Ora è necessario tradurre l'esito
-```
+```php
 <?php
 // $se ha il valore trovato perchè banana == banana
 // Traduciamolo con questo esito:
