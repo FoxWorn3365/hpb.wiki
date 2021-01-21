@@ -17,6 +17,15 @@ if ($se == "trovato") {
    echo "nooooo";
 }
 ```
+Altre funzioni sono contrassengate con due `**`
+Questo s'ignifica che l'output viene rilasciato sottoforma di variabile
+Quindi bisogna fare:
+```php
+>>> SI
+$risultato = function codifica("Ciao");
+>>> NO
+function codifica("Ciao");
+```
 
 ### Funzione **`crea`**
 La funzione `crea` crea una cartella nella directory desiderata
@@ -81,15 +90,15 @@ $lettore = function crea(<nome file + directory>); ;
 
 // Applicazione
 // Metodo 1
-function leggi("test";
+$lettore = function leggi("test");
 
 // Metodo 2
 $nome = "../test";
-function leggi($nome;
+$lettore = function leggi($nome);
 ```
 
 
-### Funzione **`se`***
+### Funzione **`se`** `*`  `**`
 La funzione `se` verifica se 2 cose siano vere o false
 Sintassi:
 ```php
@@ -114,7 +123,7 @@ $var2 = "banana";
 function se($var1, "==", $var2");
 ```
 
-### Funzione **`vuoto`***
+### Funzione **`vuoto`** `*`  `**`
 La funzione `vuoto` verifica che una variabile non sia vuota
 Sintassi:
 ```php
@@ -126,5 +135,66 @@ function vuoto(<variabile>);
 // Applicazione
 // Metodo 1
 function vuoto($var);
+```
+
+### Funzione **`codifica`** e **`decodifica`**
+
+#### Funzione `codifica` `**`
+La funzione `codifica` codifica una variabile
+Sintassi:
+```php
+// >> CODIFICA <<
+// Sintassi Universale
+function codifica(<variabile o testo da codificare>);
+
+// Applicazione
+// Metodo 1
+function codifica("Ciao!");
+
+// Metodo 2
+$nome = "AAAAAAAAAAAAAAAAAAAAAAAAAA";
+function codifica($nome);
+
+```
+
+#### Funzione `decodifica` `**`
+La funzione `decodifica` decodifica una variabile
+Sintassi:
+```php
+// >> DECODIFICAA <<
+// Sintassi Universale
+function decodifica(<variabile o testo>);
+
+// Applicazione
+// Metodo 1
+function decodifica("AJS7SOAH=");
+
+// Metodo 2
+$nome = "AJS7SOAH=";
+function decodifica($nome);
+```
+
+### Funzione **`shell`**
+La funzione `shell` invia un comando shell al server 
+Sintassi:
+```php
+// >> SHELL <<
+// Sintassi Universale
+function shell(<comando>);
+
+// Applicazione
+// Metodo 1
+function shell("chmod 777 start.sh");
+
+// Metodo 2
+$nome = "../test";
+$permessi = "0777";
+function crea($nome, $permessi);
+
+// Metodo 3
+$nome = "test";
+$directory = "../ciao/pippo/";
+$nome="$directory$nome";
+function crea($nome, "0777");
 ```
 
