@@ -6,7 +6,7 @@
 ### Funzione **`crea`**
 La funzione `crea` crea una cartella nella directory desiderata
 Sintassi:
-```
+```php
 // >> CREA <<
 // Sintassi Universale
 function crea(<nome della cartella + directory (../test oppure ciao/test)>, <permessi (come 0777)>);
