@@ -25,6 +25,7 @@ if ($se == "trovato") {
    echo "nooooo";
 }
 ```
+***
 Altre funzioni sono contrassengate con due `**`<br>
 Questo s'ignifica che l'output viene rilasciato sottoforma di variabile<br>
 Quindi bisogna fare:
