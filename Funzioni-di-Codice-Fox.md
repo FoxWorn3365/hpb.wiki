@@ -5,9 +5,17 @@
 
 ## ATTENZIONE!
 Alcune variabili sono contrassegnate con un `*`
-In quel caso la variabile rialscia come output un "trovato" oppure "non trovato"
+In questo caso la funzione rilascia come output una variabile con 2 possibili valori: `trovato` e `non trovato`
 Ecco come fare:
 ```php
+// RICORDO CHE
+>>> SI
+$se = function se("banana", "==", "banana");
+>>> NO
+function se("banana", "==", "banana");
+
+//...
+
 $se = function se("banana", "==", "banana");
 if ($se == "trovato") {
    // Metti l'azione da eseguire se banana==banana
@@ -98,7 +106,7 @@ $lettore = function leggi($nome);
 ```
 
 
-### Funzione **`se`** `*`  `**`
+### Funzione **`se`** `*`
 La funzione `se` verifica se 2 cose siano vere o false
 Sintassi:
 ```php
@@ -123,7 +131,7 @@ $var2 = "banana";
 function se($var1, "==", $var2");
 ```
 
-### Funzione **`vuoto`** `*`  `**`
+### Funzione **`vuoto`** `*`
 La funzione `vuoto` verifica che una variabile non sia vuota
 Sintassi:
 ```php
@@ -198,3 +206,78 @@ $nome="$directory$nome";
 function crea($nome, "0777");
 ```
 
+### Funzione **`sostituisci`** `**`
+La funzione `sostituisci` sostituisce un carattere con uno a scelta
+Sintassi:
+```php
+// >> SOSTITUISCI <<
+// Sintassi Universale
+$sost = function sostituisci(<carattere da sostituire>, <carattere che sostituirà il carattere a sostituire>, <variabile o testo>);
+
+// Applicazione
+// Metodo 1
+$sost = function sostituisci("a", "9", "Ciao a tutti!")
+// Output: Ci9o 9 tutti!
+// Come si può notare ha sostituito la lettera a al numero 9
+
+// Metodo 2
+$testo = "Ciao a tutti!";
+$sost = function sostituisci("a", "9", $testo);
+// Output: Ci9o 9 tutti!
+// Come si può notare ha sostituito la lettera a al numero 9
+```
+
+### Funzione **`reindirizzamento`**
+La funzione `reindirizzamento` reindirizza l'utente all'url indicato con il ritardo indicato
+Sintassi:
+```php
+// >> REINDIRIZZAMENTO <<
+// Sintassi Universale
+function reindirizzamento(<url dove reindirizzare l'utente>, <ritardo in secondi>);
+
+// Applicazione
+// Metodo 1
+function reindirizzamento("http://foxcode.ml/code/reindirizzato", "5");
+// In questo caso vengo reindirizzato alla pagina http://foxcode.ml/code/reindirizzato con 5 secondi di ritardo
+// Se lasciassi vuoto il campo quindi function reindirizzamento("http://foxcode.ml/code/reindirizzato"); mi reindirizzerebbe immediatamente
+
+// Metodo 2
+$url = "http://foxcode.ml/code/reindirizzato";
+function reindirizzamento($url);
+```
+
+### Funzione **`trova`** `*`
+La funzione `trova` trova un carattere oppure una parola in una variabile
+Ricordiamo che la funzione `trova` è case sensitive quindi non disingue MAIUSCOLE da minuscole
+Sintassi:
+```php
+// >> TROVA <<
+// Sintassi Universale
+$trova = function trova(<carattere da trovare>, <stringa o variabile>);
+
+// Applicazione
+// Metodo 1
+$trova = function trova("ciao", "Ciao a tutti");
+
+// Metodo 2
+$nome = "Banana";
+$testo = "Mi piacciono nel BaNaNe gialle;
+$trova = function trova($nome, $testo);
+```
+
+### Funzione **`esiste`** `*`
+La funzione `esiste` verifica che un file oppure una cartella esista
+Sintassi:
+```php
+// >> ESISTE <<
+// Sintassi Universale
+$esiste = function esiste(<nome del file o della cartella includendo la directory>);
+
+// Applicazione
+// Metodo 1
+$esiste = function esiste("../../naopleone/bonaparte/test.txt");
+
+// Metodo 2
+$file = "../../napoleone/bonaparte/test.txt";
+$esiste = function esiste($file);
+```
