@@ -79,7 +79,7 @@ function crea($nome, "ciao", "a+");
 ```
 
 
-### Funzione **`leggi`**
+### Funzione **`leggi`** `**`
 La funzione `leggi` legge un file nella directory desiderata
 Sintassi:
 ```php
