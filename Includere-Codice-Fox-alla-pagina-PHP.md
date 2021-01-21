@@ -7,7 +7,7 @@ Per aggiungere la sintassi di **Codice Fox** ad una pagina basta chiamare il fil
 **Ricordiamo che bisogna sapere quale è la cartella dove è stato installato FoxOS**
 
 Se la cartella è `/var/www/fcode` basta fare
-```
+```php
 <?php
 // Siamo nella cartella /var/www/faraone/ciao/index.php
 // Per salire di cartella basterà usare ../
