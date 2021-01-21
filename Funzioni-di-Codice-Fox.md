@@ -27,3 +27,77 @@ $directory = "../ciao/pippo/";
 $nome="$directory$nome";
 function crea($nome, "0777");
 ```
+
+
+### Funzione **`scrivi`**
+La funzione `scrivi` crea un file nella directory desiderata
+Sintassi:
+```php
+// >> SCRIVI <<
+// Sintassi Universale
+function scrivi(<nome del file + directory>, <il contenuto del file>, <metodo di apertura. usa "w+" per eliminare il testo precedente e invece "a+" per andare a capo senza eliminare niente);
+
+// Applicazione
+// Metodo 1
+function scrivi("test.txt", "Ciao il mio primo file!", "a+");
+
+// Metodo 2
+$nome = "../test.txt";
+$contenuto = "0777";
+$metodo = "w+";
+function scrivi($nome, $contenuto, $metodo);
+
+// Metodo 3
+$nome = "test.txt";
+$directory = "../ciao/pippo/";
+$nome="$directory$nome";
+function crea($nome, "ciao", "a+");
+```
+
+
+### Funzione **`leggi`**
+La funzione `legge` legge un file nella directory desiderata
+Sintassi:
+```php
+// >> LEGGI <<
+// Sintassi Universale
+$lettore = function crea(<nome file + directory>); ;
+// In questo caso leggiamo un file e salviamo il contenuto nella variabile $lettore. Per annunciarlo facciamo echo $lettore
+
+// Applicazione
+// Metodo 1
+function leggi("test";
+
+// Metodo 2
+$nome = "../test";
+function leggi($nome;
+```
+
+
+### Funzione **`se`**
+La funzione `se` verifica se 2 cose siano vere o false
+Sintassi:
+```php
+// >> SE <<
+// Sintassi Universale
+function se(<variabile 1>, <segno (==, =, !=, ===, <, <=, >=, >)>, <variabile 2>, <output se è vero>, <output se è falso>);
+// Verifichiamo se la variabile uno sta alla variabile 2 quanto lo definisce il segno. Il primo output succede se è vero mentre il secondo se è falso
+
+// Applicazione
+// Metodo 1
+function se ("banana", "==", "banana", "E' VEROOO", "NON E' VEROOO");
+
+// Metodo 2
+$var1 = "banana";
+$var2 = "banana";
+$segno = "==";
+$output1 = "E' VEROOO";
+$output2 = "NON E' VEROOO";
+function se ($var1, $segno, $var2, $output1, $output2);
+
+// Metodo 3
+$var1 = "banana";
+$var2 = "banana";
+$output1 = "E' VEROOO";
+function se($var1, "==", $var2", $output1, "NON E' VEROOO");
+```
