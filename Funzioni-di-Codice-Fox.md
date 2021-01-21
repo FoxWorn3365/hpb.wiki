@@ -95,49 +95,36 @@ Sintassi:
 ```php
 // >> SE <<
 // Sintassi Universale
-function se(<variabile 1>, <segno (==, =, !=, ===, <, <=, >=, >)>, <variabile 2>, <output se è vero>, <output se è falso>);
+function se(<variabile 1>, <segno (==, =, !=, ===, <, <=, >=, >)>, <variabile 2>);
 // Verifichiamo se la variabile uno sta alla variabile 2 quanto lo definisce il segno. Il primo output succede se è vero mentre il secondo se è falso
 
 // Applicazione
 // Metodo 1
-function se ("banana", "==", "banana", "E' VEROOO", "NON E' VEROOO");
+function se("banana", "==", "banana");
 
 // Metodo 2
 $var1 = "banana";
 $var2 = "banana";
 $segno = "==";
-$output1 = "E' VEROOO";
-$output2 = "NON E' VEROOO";
-function se ($var1, $segno, $var2, $output1, $output2);
+function se($var1, $segno, $var2);
 
 // Metodo 3
 $var1 = "banana";
 $var2 = "banana";
-$output1 = "E' VEROOO";
-function se($var1, "==", $var2", $output1, "NON E' VEROOO");
+function se($var1, "==", $var2");
 ```
 
 ### Funzione **`vuoto`***
 La funzione `vuoto` verifica che una variabile non sia vuota
 Sintassi:
 ```php
-// >> CREA <<
+// >> VUOTO <<
 // Sintassi Universale
-function crea(<nome della cartella + directory (../test oppure ciao/test)>, <permessi (come 0777)>);
-// In questo caso creiamo una cartella o in ../test oppure in ciao/test con i permessi a 0777
+function vuoto(<variabile>);
+// In questo caso verifichiamo che una variabile non sia vuota
 
 // Applicazione
 // Metodo 1
-function crea("test", "0777");
-
-// Metodo 2
-$nome = "../test";
-$permessi = "0777";
-function crea($nome, $permessi);
-
-// Metodo 3
-$nome = "test";
-$directory = "../ciao/pippo/";
-$nome="$directory$nome";
-function crea($nome, "0777");
+function vuoto($var);
 ```
+
