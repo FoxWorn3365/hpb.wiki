@@ -4,8 +4,8 @@
 `Lista aggiornata per la versione v0.7`
 
 ## ATTENZIONE!
-Alcune variabili sono contrassegnate con un `*`
-In questo caso la funzione rilascia come output una variabile con 2 possibili valori: `trovato` e `non trovato`
+Alcune variabili sono contrassegnate con un `*`<br>
+In questo caso la funzione rilascia come output una variabile con 2 possibili valori: `trovato` e `non trovato`<br>
 Ecco come fare:
 ```php
 // RICORDO CHE
@@ -25,8 +25,8 @@ if ($se == "trovato") {
    echo "nooooo";
 }
 ```
-Altre funzioni sono contrassengate con due `**`
-Questo s'ignifica che l'output viene rilasciato sottoforma di variabile
+Altre funzioni sono contrassengate con due `**`<br>
+Questo s'ignifica che l'output viene rilasciato sottoforma di variabile<br>
 Quindi bisogna fare:
 ```php
 >>> SI
@@ -36,7 +36,7 @@ function codifica("Ciao");
 ```
 
 ### Funzione **`crea`**
-La funzione `crea` crea una cartella nella directory desiderata
+La funzione `crea` crea una cartella nella directory desiderata<br>
 Sintassi:
 ```php
 // >> CREA <<
@@ -62,7 +62,7 @@ function crea($nome, "0777");
 
 
 ### Funzione **`scrivi`**
-La funzione `scrivi` crea un file nella directory desiderata
+La funzione `scrivi` crea un file nella directory desiderata<br>
 Sintassi:
 ```php
 // >> SCRIVI <<
@@ -88,7 +88,7 @@ function crea($nome, "ciao", "a+");
 
 
 ### Funzione **`leggi`** `**`
-La funzione `leggi` legge un file nella directory desiderata
+La funzione `leggi` legge un file nella directory desiderata<br>
 Sintassi:
 ```php
 // >> LEGGI <<
@@ -107,7 +107,7 @@ $lettore = function leggi($nome);
 
 
 ### Funzione **`se`** `*`
-La funzione `se` verifica se 2 cose siano vere o false
+La funzione `se` verifica se 2 cose siano vere o false<br>
 Sintassi:
 ```php
 // >> SE <<
@@ -148,7 +148,7 @@ function vuoto($var);
 ### Funzione **`codifica`** e **`decodifica`**
 
 #### Funzione `codifica` `**`
-La funzione `codifica` codifica una variabile
+La funzione `codifica` codifica una variabile<br>
 Sintassi:
 ```php
 // >> CODIFICA <<
@@ -166,7 +166,7 @@ function codifica($nome);
 ```
 
 #### Funzione `decodifica` `**`
-La funzione `decodifica` decodifica una variabile
+La funzione `decodifica` decodifica una variabile<br>
 Sintassi:
 ```php
 // >> DECODIFICAA <<
@@ -183,7 +183,7 @@ function decodifica($nome);
 ```
 
 ### Funzione **`shell`**
-La funzione `shell` invia un comando shell al server 
+La funzione `shell` invia un comando shell al server<br>
 Sintassi:
 ```php
 // >> SHELL <<
@@ -207,7 +207,7 @@ function crea($nome, "0777");
 ```
 
 ### Funzione **`sostituisci`** `**`
-La funzione `sostituisci` sostituisce un carattere con uno a scelta
+La funzione `sostituisci` sostituisce un carattere con uno a scelta<br>
 Sintassi:
 ```php
 // >> SOSTITUISCI <<
@@ -228,7 +228,7 @@ $sost = function sostituisci("a", "9", $testo);
 ```
 
 ### Funzione **`reindirizzamento`**
-La funzione `reindirizzamento` reindirizza l'utente all'url indicato con il ritardo indicato
+La funzione `reindirizzamento` reindirizza l'utente all'url indicato con il ritardo indicato<br>
 Sintassi:
 ```php
 // >> REINDIRIZZAMENTO <<
@@ -247,8 +247,8 @@ function reindirizzamento($url);
 ```
 
 ### Funzione **`trova`** `*`
-La funzione `trova` trova un carattere oppure una parola in una variabile
-Ricordiamo che la funzione `trova` è case sensitive quindi non disingue MAIUSCOLE da minuscole
+La funzione `trova` trova un carattere oppure una parola in una variabile<br>
+Ricordiamo che la funzione `trova` è case sensitive quindi non disingue MAIUSCOLE da minuscole<br>
 Sintassi:
 ```php
 // >> TROVA <<
@@ -266,7 +266,7 @@ $trova = function trova($nome, $testo);
 ```
 
 ### Funzione **`esiste`** `*`
-La funzione `esiste` verifica che un file oppure una cartella esista
+La funzione `esiste` verifica che un file oppure una cartella esista<br>
 Sintassi:
 ```php
 // >> ESISTE <<
