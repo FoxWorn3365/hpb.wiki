@@ -6,7 +6,7 @@
 • [Windows](https://github.com/FoxWorn3365/hpb/wiki/Installazione#Windows)<br>
 • [MacOS](https://github.com/FoxWorn3365/hpb/wiki/Installazione#MacOS)<br>
 [Utilità](https://github.com/FoxWorn3365/hpb/)<br>
-• [Sintassi di HPB]/https://github.com/FoxWorn3365/hpb/wiki/Sintassi)>br>
+• [Sintassi di HPB](https://github.com/FoxWorn3365/hpb/wiki/Sintassi)<br>
 [Funzioni](https://github.com/FoxWorn3365/hpb/wiki/Funzioni)<br>
 • [Lista delle Funzioni](https://github.com/FoxWorn3365/hpb/wiki/Funzioni-di-Codice-Fox)<br>
 • [Includere HPB in una Pagina](https://github.com/FoxWorn3365/hpb/wiki/Includere-Codice-Fox-alla-pagina-PHP)<br>
