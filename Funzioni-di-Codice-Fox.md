@@ -240,15 +240,15 @@ Sintassi:
 ```php
 // >> FORM <<
 // Sintassi Universale
-$esiste = form(<nome del form>);
+$form = form(<nome del form>);
 
 // Applicazione
 // Metodo 1
-$esiste = form("nome");
+$form = form("nome");
 
 // Metodo 2
-$form = "nome";
-$esiste = form($form);
+$campo = "nome";
+$form = form($campo);
 ```
 
 ### Funzione **`url`** `**`
