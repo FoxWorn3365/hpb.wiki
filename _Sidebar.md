@@ -7,6 +7,6 @@
 • [MacOS](https://github.com/FoxWorn3365/hpb/wiki/Installazione#MacOS)<br>
 [Funzioni](https://github.com/FoxWorn3365/hpb/wiki/Funzioni)<br>
 • [Lista delle Funzioni](https://github.com/FoxWorn3365/hpb/wiki/Funzioni-di-Codice-Fox)<br>
-• [Includere Codice Fox alla Pagina](https://github.com/FoxWorn3365/hpb/wiki/Includere-Codice-Fox-alla-pagina-PHP)<br>
+• [Includere HPB in una Pagina](https://github.com/FoxWorn3365/hpb/wiki/Includere-Codice-Fox-alla-pagina-PHP)<br>
 • [Funzioni con Esito Speciale](https://github.com/FoxWorn3365/hpb/wiki/Funzioni-con-esito-Speciale-Codice-Fox)<br>
 
