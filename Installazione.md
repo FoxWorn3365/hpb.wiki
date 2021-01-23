@@ -6,7 +6,7 @@
 ### Linux
 Linux è il sistema operativo migliore per HPB. <br>
 Per installarlo sarà necessario fare questi semplici passi:<br>
-```shell
+```sh
 // 1 - Prendiamo il file install.sh
 # wget https://raw.githubusercontent.com/FoxWorn3365/codice-fox/main/src/install.sh
 // 2 - Ora eseguiamo il file install.sh
