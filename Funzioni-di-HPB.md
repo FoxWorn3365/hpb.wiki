@@ -22,10 +22,10 @@ Tutte le funzioni contrassegnate con `**` rilasciano il loro esito sotto forma d
 ```php
 // Usiamo la funzione codifica
 echo codifica("ciao!");
-```
+```<br><br>
 
 
-<br>
+
 ### Funzione **`crea`**
 La funzione `crea` crea una cartella nella directory desiderata<br>
 Sintassi:
