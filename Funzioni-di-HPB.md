@@ -1,41 +1,31 @@
-# Codice Fox - Wiki
+# HPB - Wiki
 
 ## Lista delle Funzioni
-`Lista aggiornata per la versione v0.7`
+`Lista aggiornata per la versione v0.7.1`
 
 ## ATTENZIONE!
-Alcune variabili sono contrassegnate con un `*`<br>
-In questo caso la funzione rilascia come output una variabile con 2 possibili valori: `trovato` e `non trovato`<br>
-Ecco come fare:
+Ricordiamo che **tutte** le funzioni contrassegnate con un `*` rilasciano un output speciale<br>
+L'output rilasciato potrebbe essere `trovato` se è vero mentre `non trovato` se è falso<br>
+Vediamo qualche esempio:
 ```php
-// RICORDO CHE
->>> SI
-$se = se("banana", "==", "banana");
->>> NO
-se("banana", "==", "banana");
-
-//...
-
-$se = se("banana", "==", "banana");
-if ($se == "trovato") {
-   // Metti l'azione da eseguire se banana==banana
-   echo "trovatooo!";
+// Ora noi andremo a guardare la funzione vuoto
+// Usiamola in questo modo
+if (vuoto("ciao") == "trovato" {
+   // Metti qui il codice che vuoi eseguire se la variabile è vuota
+   echo "E' VUOTAAAAA";
 } else {
-   // Metti l'azione da eseguire se banana!=banana
-   echo "nooooo";
+   // Metti qui il codice che vuoi eseguire se la variabile non è vuota
+   echo "NOOOOOOOOOO";
 }
 ```
-***
-Altre funzioni sono contrassengate con due `**`<br>
-Questo s'ignifica che l'output viene rilasciato sottoforma di variabile<br>
-Quindi bisogna fare:
+Tutte le funzioni contrassegnate con `**` rilasciano il loro esito sotto forma di funzione quindi:<br>
 ```php
->>> SI
-$risultato = codifica("Ciao");
->>> NO
-codifica("Ciao");
+// Usiamo la funzione codifica
+echo codifica("ciao!");
 ```
 
+
+<br>
 ### Funzione **`crea`**
 La funzione `crea` crea una cartella nella directory desiderata<br>
 Sintassi:
