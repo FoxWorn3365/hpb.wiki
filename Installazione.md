@@ -16,8 +16,11 @@ Per installarlo sarà necessario fare questi semplici passi:<br>
 
 
 ### Windows
-In Windows la situazione si complica. Sarà necessario semplicemente adare su [questo link](https://raw.githubusercontent.com/FoxWorn3365/codice-fox/main/src/loader.php) e copiare tutto il contenuto.<br> Infine caricarlo in un file .php chiamato `loader.php`
-
+#### Windows 7,8,10
+Per installare **HPB** basterà usare la Powershell di Windows<br>
+Premere i tasti `Windows + R` per aprire la pagina di Windows *Esegui*<br>
+Scrivere nella pagina di Windows *Esegui* `Powershell` e premere Esegui<br>
+Scrivere su Powershell `wget https://raw.githubusercontent.com/FoxWorn3365/hpb/main/src/loader.php`
 
 
 ### MacOS
