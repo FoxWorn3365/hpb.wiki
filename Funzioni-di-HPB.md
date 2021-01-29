@@ -4,25 +4,33 @@
 `Lista aggiornata per la versione v0.7.1`
 
 ## ATTENZIONE!
-Ricordiamo che **tutte** le funzioni contrassegnate con un `*` rilasciano un output speciale<br>
-L'output rilasciato potrebbe essere `trovato` se è vero mentre `non trovato` se è falso<br>
-Vediamo qualche esempio:
+Ricordiamo che **tutte** le funzioni contrassegnate con `*` o con `**` rilasciano l'output sotto una variabile chiamata `$output`.<br>
+Ora guardiamo come applicarle:
+#### Funzioni contrassegnate con `*`
+Tutte le funzioni contrassegnate con `*` rilasciano 2 tipi di output sotto la variabile `$output`<br>
+Ecco quali possono essere gli output:<br>
+`trovato`: In caso sia vero<br>
+`non trovato`: In caso non sia vero<br>
+Ecco alcuni esempi
 ```php
-// Ora noi andremo a guardare la funzione vuoto
-// Usiamola in questo modo
-if (vuoto("ciao") == "trovato" {
-   // Metti qui il codice che vuoi eseguire se la variabile è vuota
-   echo "E' VUOTAAAAA";
+// Ora utilizzeremo la funzione uguale
+uguale("banana", "ananas");
+// Ora recuperiamo l'output
+// Definiamo la risposta con la variabile $uguale
+$uguale=$output;
+// Ora puliamo la variabile $output in modo che si possa eseguire altre operazioni con output $output
+pulisci();
+// Ora operiamo sulla funzione uguale
+// Usiamo la variabile $uguale che sarà uguale a "non trovato" perchè banana non è uguale ad ananas
+if ($uguale == "trovato") {
+   // Dopo questo commento bisogna inserire quello che bisogna fare se la funzione uguale è vera
+   echo "Verooooo";
 } else {
-   // Metti qui il codice che vuoi eseguire se la variabile non è vuota
-   echo "NOOOOOOOOOO";
+   // Dopo questo commento bisogna inserire quello che bisogna fare se la funzione uguale è falsa
+   echo "Falsooooo";
 }
 ```
-Tutte le funzioni contrassegnate con `**` rilasciano il loro esito sotto forma di funzione quindi:<br>
-```php
-// Usiamo la funzione codifica
-echo codifica("ciao!");
-```
+
 
 ***
 ***
