@@ -31,8 +31,18 @@ if ($uguale == "trovato") {
 }
 ```
 
+#### Funzioni contrassegnate con `**`
+Tutte le funzioni contrassegnate con `**` rilasciano un output semplice sotto la variabile `$output`.<br>
+Ecco un esempio:
+```php
+// Usiamo la funzione codifica
+codifica("Ciao!");
+// Ora annunciamo il risultato
+stampa($output);
+// Ora puliamo la variabile $output
+pulisci();
+```
 
-***
 ***
 
 
