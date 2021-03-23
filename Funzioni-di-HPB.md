@@ -4,8 +4,13 @@
 `Lista aggiornata per la versione v0.7.1`
 
 ## ATTENZIONE!
-Ricordiamo che **tutte** le funzioni contrassegnate con `*` o con `**` rilasciano l'output sotto una variabile chiamata `$output`.<br>
-Ora guardiamo come applicarle:
+Ricordiamo che tutte le funzioni di HPB danno come risultato un `return` quindi per recuperare un risultato basterà impostare così il codice:<br>
+Guardiamo!
+```php
+$codificato = codifica("ciao");
+echo $codificato;
+```
+Come si può vedere si possono assegnare alla funzione *codifica* più variabili
 #### Funzioni contrassegnate con `*`
 Tutte le funzioni contrassegnate con `*` rilasciano 2 tipi di output sotto la variabile `$output`<br>
 Ecco quali possono essere gli output:<br>
