@@ -3,6 +3,9 @@
 ## Lista delle Funzioni
 `Lista aggiornata per la versione v0.7.1`
 
+# ⚠️ ATTENZIONE ⚠
+## La wiki NON è aggiornata ed è da considerare decrepita ed errata per le nuove funzioni
+
 ## ATTENZIONE!
 Ricordiamo che tutte le funzioni di HPB danno come risultato un `return` quindi per recuperare un risultato basterà impostare così il codice:<br>
 Guardiamo!
